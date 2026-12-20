@@ -49,15 +49,15 @@ Contributions welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first.
 
 ## Editor support
 
-- [rattle-vscode](https://github.com/fakhrul62/rattle-vscode) - VS Code extension for `.rt` and `.antt`: highlighting with contracts shown as AnTT, brackets and snippets. Tested against every `.rt` file in the repository.
-- [tree-sitter-rattle](https://github.com/fakhrul62/tree-sitter-rattle) - tree-sitter grammar for Neovim, Helix and others. Parses 99.97% of the valid `.rt` files in the repository, and hands clauses to tree-sitter-antt.
+- [rattle-vscode](https://github.com/fakhrul62/rattle-vscode) - VS Code extension for `.rt` and `.antt`: contracts highlighted as AnTT, snippets, and AnTT's language server for errors and goals as you type.
+- [tree-sitter-rattle](https://github.com/fakhrul62/tree-sitter-rattle) - tree-sitter grammar for Neovim, Helix and others. Parses 99.97% of the valid `.rt` files in the repository, and hands clauses to tree-sitter-antt. [Try it in the browser](https://fakhrul62.github.io/tree-sitter-rattle/).
 - [AnTT's TextMate grammar](https://github.com/anthropics/rattle/blob/main/antt/editors/antt.tmLanguage.json) - Official.
 - [tree-sitter-antt](https://github.com/anthropics/rattle/tree/main/antt/editors/tree-sitter) - Official.
 - [The Rattle formatter](https://github.com/anthropics/rattle/blob/main/rattle/tools/format/README.md) - Official.
 
 ## Development environments
 
-- [rattle-dev](https://github.com/fakhrul62/rattle-dev) - Docker image and dev container (VS Code, Codespaces) with the pinned toolchain, a host check and a bootstrap script.
+- [rattle-dev](https://github.com/fakhrul62/rattle-dev) - Prebuilt AnTT (`antt` and `antt-core`, built in public CI with attestations), plus a Docker image and dev container for building and sharing the compiler.
 
 ## AI tools
 
